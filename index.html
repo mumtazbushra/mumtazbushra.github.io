@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bushra Mumtaz | Food scientist</title>
+<meta name="description" content="Bushra Mumtaz, M.S. Food scientist working on toxic-element and contaminant analysis of processed fruit products and on the validation of screening methods.">
+<meta property="og:title" content="Bushra Mumtaz | Food scientist">
+<meta property="og:description" content="Toxic-element and contaminant analysis of processed fruit products; screening-method validation; open-source tools for food-safety laboratories.">
+<meta property="og:type" content="profile">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <a class="brand" href="#top">Bushra Mumtaz</a>
+  <nav aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#software">Software</a>
+    <a href="#publications">Publications</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="hero-text">
+    <p class="eyebrow">Food scientist</p>
+    <h1>Bushra Mumtaz, M.S.</h1>
+    <p class="lede">I measure toxic elements and contaminants in processed fruit products, and I build the statistics and tools a laboratory needs to show that a low-cost screening test can be trusted.</p>
+    <p class="role">Senior Scientific Officer, Institute of Food Science and Technology, Bangladesh Council of Scientific and Industrial Research (BCSIR)</p>
+    <p class="links">
+      <a class="button" href="https://github.com/mumtazbushra">GitHub</a>
+      <a class="button ghost" href="https://scholar.google.com/citations?user=6vZWvA0AAAAJ&hl=en">Google Scholar</a>
+    </p>
+  </div>
+  <figure class="portrait">
+    <img src="photo.jpg" width="840" height="986" alt="Portrait of Bushra Mumtaz">
+  </figure>
+</section>
+
+<section class="facts" aria-label="At a glance">
+  <div><strong>14 years</strong><span>at Bangladesh's national food research laboratory</span></div>
+  <div><strong>8</strong><span>peer-reviewed articles on food analysis and safety</span></div>
+  <div><strong>5</strong><span>open-source projects, 10 tools</span></div>
+  <div><strong>2</strong><span>research projects funded by the Ministry of Science and Technology</span></div>
+</section>
+
+<section id="work">
+  <h2>What I work on</h2>
+  <div class="two">
+    <div>
+      <h3>Toxic elements in fruit products</h3>
+      <p>Lead, cadmium, arsenic and other elements in juices, jams, jellies, sauces and fresh fruit, measured by flame and graphite-furnace atomic absorption spectrometry. My published surveys report these elements alongside preservatives, minerals and microbiological quality in products bought on the market.</p>
+    </div>
+    <div>
+      <h3>Screening-method validation</h3>
+      <p>A screening test is only useful if its error is known. I work on how to compare a lower-cost screen with the reference method (ICP-MS) at a regulatory action level: how many samples are needed, where the decision cut-offs belong, and how often the screen misses a sample that truly exceeds the level.</p>
+    </div>
+    <div>
+      <h3>Food authentication and adulterants</h3>
+      <p>Chemometric classification of FTIR spectra to tell fruit juices apart, and the effect of chemical ripening agents such as ethephon on the nutritional quality of banana.</p>
+    </div>
+    <div>
+      <h3>Bioactive compounds</h3>
+      <p>Extraction and quantification of lycopene, β-carotene and total phenolics from tomato and papaya, and the formulation of fruit drinks enriched with them.</p>
+    </div>
+  </div>
+
+  <aside class="note">
+    <h3>Current direction</h3>
+    <p>I am developing a plan for a two-tier screening approach for lead, cadmium and arsenic in processed fruit products eaten by infants and young children: a handheld X-ray check of dry ingredients, and a graphite-furnace screen of finished products, each compared with ICP-MS. The plan is to publish the protocol and data openly and to test the procedure in other laboratories. This work is at the planning stage. The method has not yet been validated.</p>
+  </aside>
+</section>
+
+<section id="software">
+  <h2>Open-source software</h2>
+  <p class="intro">Five small projects with ten tools between them, written for the validation, quality-control, data-sharing and transfer steps of that plan. All are free under the MIT licence and have no dependencies beyond Python or a web browser. They are software for analysing and recording results; none is a validated analytical method, and the example data in each are synthetic. They were written with the help of an AI coding assistant.</p>
+  <div class="cards">
+    <article class="card">
+      <h3><a href="https://github.com/mumtazbushra/screenval">screenval</a></h3>
+      <p>Plan and analyse the comparison of a screening method with the reference method at an action level.</p>
+      <ul><li><code>samplesize</code>: exceeding samples needed to demonstrate a false-negative limit</li><li><code>validate</code>: decision cut-offs, false-negative rate, agreement statistics</li></ul>
+      <p class="tag">Python</p>
+    </article>
+    <article class="card">
+      <h3><a href="https://github.com/mumtazbushra/qcbench">qcbench</a></h3>
+      <p>Quality-control figures for an analytical batch.</p>
+      <ul><li><code>lod</code>: limits of detection and quantification from replicates and from a calibration</li><li><code>recovery</code>: spike and reference-material recovery against an acceptance window</li></ul>
+      <p class="tag">Python</p>
+    </article>
+    <article class="card">
+      <h3><a href="https://github.com/mumtazbushra/occurdata">occurdata</a></h3>
+      <p>Occurrence data for toxic elements in food, in a documented format.</p>
+      <ul><li><code>check</code>: row-by-row checks of a data file</li><li><code>summarize</code>: detection rates, means with non-detects handled three ways, share above an action level</li></ul>
+      <p class="tag">Python</p>
+    </article>
+    <article class="card">
+      <h3><a href="https://github.com/mumtazbushra/interlab">interlab</a></h3>
+      <p>Statistics for an inter-laboratory study, following ISO 5725-2.</p>
+      <ul><li><code>precision</code>: repeatability, reproducibility and HorRat</li><li><code>outliers</code>: Cochran's and Grubbs' tests</li></ul>
+      <p class="tag">Python</p>
+    </article>
+    <article class="card">
+      <h3><a href="https://github.com/mumtazbushra/lotscreen">lotscreen</a></h3>
+      <p>Two offline pages for food processors.</p>
+      <ul><li>Worksheet: looks up the FDA action level for a food category, classifies a screening result, keeps a lot record</li><li>Record summary: counts lots by class, product and month</li></ul>
+      <p class="tag">JavaScript, runs in a browser</p>
+    </article>
+  </div>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <h3>Peer-reviewed articles</h3>
+  <ol class="pubs">
+    <li><span class="year">2025</span><p><strong>Mumtaz, B.</strong>, Jahan, S., Motalab, M., Saha, B.K., Jesmin, M. Exploring the changes in nutritional quality of banana fruits (<em>Musa</em> spp.) using ethephon as ripening agents. <em>Food Science and Technology</em>, 13(1), 44–55. <a href="https://www.hrpub.org/journals/article_info.php?aid=14876">Article</a></p></li>
+    <li><span class="year">2022</span><p>Motalab, M., <strong>Mumtaz, B.</strong>, Mohajan, S., Saha, B.K., Jahan, S. Heavy metals, trace elements, minerals and ascorbic acid content of occasionally consumed eight indigenous fruits in Bangladesh. <em>Food Research</em>, 6(5), 403–411. <a href="https://doi.org/10.26656/fr.2017.6(5).584">DOI</a></p></li>
+    <li><span class="year">2020</span><p>Akter, M.K., Motalab, M., Zubair, M.A., Haque, M.Z., Saha, B.K., <strong>Mumtaz, B.</strong> Isolation and quantification of lycopene and determination of β-carotene and total phenolic contents from tomato (<em>Lycopersicum esculentum</em>) by using various methods. <em>International Journal of Food Science and Nutrition Dietetics</em>, 9(1), 442–447.</p></li>
+    <li><span class="year">2019</span><p><strong>Mumtaz, B.</strong>, Mozakkin, M.J.I., Motalab, M., Jahan, S., Ferdous, T., Saha, B.K. Nutritional and microbiological evaluation on jams and jellies available in Bangladesh. <em>American Journal of Food and Nutrition</em>, 7, 113–119. <a href="http://www.sciepub.com/AJFN/abstract/11132">Article</a></p></li>
+    <li><span class="year">2019</span><p>Rayhan, M., <strong>Mumtaz, B.</strong>, Motalab, M., Zubair, M.A., Haque, M.Z., Saha, B.K. Extraction and quantification of lycopene, β-carotene and total phenolic contents from papaya (<em>Carica papaya</em>) and formulation of lycopene enriched fruit drinks. <em>American Journal of Food and Nutrition</em>, 7(2), 55–63. <a href="http://pubs.sciepub.com/ajfn/7/2/4/index.html">Article</a></p></li>
+    <li><span class="year">2018</span><p>Synal, A., <strong>Mumtaz, B.</strong>, Motalab, M., Jahan, S., Haque, M.M., Saha, B.K. Nutritional and microbiological evaluation on sauces and ketchups available in Bangladesh. <em>International Food Research Journal</em>, 25(1), 357–365.</p></li>
+    <li><span class="year">2017</span><p>Uddin, M.N., Majumder, A.K., Ahamed, S., Saha, B.K., <strong>Mumtaz, B.</strong> Chemometrics assisted method for classification of mango juice by FTIR spectroscopic data. <em>Bangladesh Journal of Scientific and Industrial Research</em>, 52(2), 73–80. <a href="https://www.banglajol.info/index.php/BJSIR/article/view/32909">Article</a></p></li>
+    <li><span class="year">2015</span><p>Salma, I.J., Sajib, M.A.M., Motalab, M., <strong>Mumtaz, B.</strong>, Jahan, S., Hoque, M.M., Saha, B.K. Comparative evaluation of macro and micro-nutrient element and heavy metal contents of commercial fruit juices available in Bangladesh. <em>American Journal of Food and Nutrition</em>, 3(2), 56–63. <a href="http://pubs.sciepub.com/ajfn/3/2/4/index.html">Article</a></p></li>
+  </ol>
+  <p class="more">These articles have been cited by independent groups in journals including <em>Food and Chemical Toxicology</em>, the <em>Journal of Food Protection</em>, <em>Food Chemistry</em> and <em>Applied Food Research</em>. The current record is on <a href="https://scholar.google.com/citations?user=6vZWvA0AAAAJ&hl=en">Google Scholar</a>.</p>
+
+  <h3>Conference presentations</h3>
+  <ol class="pubs">
+    <li><span class="year">2022</span><p><strong>Mumtaz, B.</strong>, Jahan, S., Motalab, M., Saha, B.K. Study on the effect of ripening hormone on nutritional profile of banana. Oral presentation, International Conference on Environmental Protection for Sustainable Development (ICEPSD-2022), Dhaka.</p></li>
+    <li><span class="year">2021</span><p><strong>Mumtaz, B.</strong>, Motalab, M., Jahan, S., Saha, B.K. Nutritional quality of banana fruits (<em>Musa</em> spp.) ripened with various concentrations of ethephon. Poster, International Conference on Science and Technology, Dhaka.</p></li>
+    <li><span class="year">2021</span><p>Jahan, S., <strong>Mumtaz, B.</strong>, Motalab, M., Hoque, M.M., Mohammad, M.R., Saha, B.K. Bio-potential of co-product from mango kernel in the food processing industry. International Conference on Science and Technology, Dhaka.</p></li>
+  </ol>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <ol class="timeline">
+    <li><span class="when">2020 to present</span><div><h3>Senior Scientific Officer</h3><p class="where">Institute of Food Science and Technology, BCSIR, Dhaka</p><p>Research on food quality, nutrition and safety. Oversight of analytical testing of food and fruit products, coordination of research programs and supervision of laboratory operations. Analytical services for food manufacturers, Bangladesh Customs and the World Food Programme.</p></div></li>
+    <li><span class="when">2011 to 2019</span><div><h3>Scientific Officer</h3><p class="where">Institute of Food Science and Technology, BCSIR, Dhaka</p><p>Food quality-assurance projects and research. Training of industry personnel in food processing and in the detection of adulterants in fruit. Supervision of university thesis students.</p></div></li>
+    <li><span class="when">2009 to 2011</span><div><h3>Laboratory Teacher</h3><p class="where">Ad-Din Women's Medical College Hospital, Dhaka</p><p>Taught laboratory techniques and food analysis.</p></div></li>
+  </ol>
+
+  <div class="two">
+    <div>
+      <h3>Education</h3>
+      <p><strong>M.S., Biochemistry and Molecular Biology</strong><br>University of Dhaka, 2008. First Class, third position.</p>
+      <p><strong>B.S. (Honours), Biochemistry and Molecular Biology</strong><br>University of Dhaka, 2006.</p>
+    </div>
+    <div>
+      <h3>Funded research</h3>
+      <p>Two projects funded by the Ministry of Science and Technology, Government of Bangladesh: the nutritional and qualitative evaluation of fruits, juice, jam, jelly, pickles and sauces on the local market; and the isolation of lycopene from tomatoes for value-added products.</p>
+    </div>
+    <div>
+      <h3>Instruments and methods</h3>
+      <p>Flame and graphite-furnace atomic absorption spectrometry; FTIR spectroscopy with multivariate classification; UV-Vis quantification of lycopene, β-carotene and total phenolics; benzoate and sorbate preservatives; total dietary fiber; microbiological and sensory evaluation of foods.</p>
+    </div>
+    <div>
+      <h3>Recognition and service</h3>
+      <p>Best Online Paper Presentation Award, American Scholarly Research Conference (ASRC), April 2025.</p>
+      <p>Associate Editor, <em>American Journal of Health and Medical Sciences</em>.</p>
+      <p>Operational and maintenance training on the Analytik Jena ZEEnit 700P atomic absorption spectrometer, February 2024.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>For questions about the software, open an issue on the relevant repository. For research matters, reach me through the profiles below.</p>
+  <p class="links">
+    <a class="button" href="https://github.com/mumtazbushra">github.com/mumtazbushra</a>
+    <a class="button ghost" href="https://scholar.google.com/citations?user=6vZWvA0AAAAJ&hl=en">Google Scholar profile</a>
+  </p>
+</section>
+
+</main>
+
+<footer class="site">
+  <p>© 2026 Bushra Mumtaz. The views on this site are my own and are not statements of my employer.</p>
+</footer>
+</body>
+</html>
